@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My dashboard — TripShield Insurance</title>
+<meta name="description" content="Manage your TripShield policies, claims, favourite plans, ShieldPoints and profile.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+<header class="site">
+<div class="nav">
+<a class="logo" href="index.html"><span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="currentColor"/><path d="M8.5 12l2.4 2.4L15.7 9.6" stroke="#0a2e3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Trip<em>Shield</em></span></a>
+<button class="icon-btn burger" id="burgerBtn" type="button" aria-label="Open menu">☰</button>
+<nav class="links" id="navLinks">
+<a href="plans.html" data-nav="plans">Plans</a>
+<a href="quote.html" data-nav="quote">Get a quote</a>
+<a href="claims.html" data-nav="claims">Claims</a>
+<a href="destinations.html" data-nav="destinations">Destinations</a>
+<a href="about.html" data-nav="about">About</a>
+<a href="faq.html" data-nav="faq">FAQ</a>
+<a href="contact.html" data-nav="contact">Contact</a>
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">☾</button>
+<span id="authArea" style="display:flex;gap:12px;align-items:center"></span>
+</nav>
+</div>
+</header>
+
+<section><div class="wrap"><div id="dashRoot"></div></div></section>
+
+<footer class="site">
+<div class="wrap">
+<div class="cols">
+<div>
+<a class="logo" href="index.html" style="color:#fff"><span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="currentColor"/><path d="M8.5 12l2.4 2.4L15.7 9.6" stroke="#0a2e3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Trip<em>Shield</em></span></a>
+<p style="margin-top:14px;max-width:22rem">Travel insurance written in plain language, priced honestly upfront, and backed by a 24/7 helpline in Bangla and English — wherever in the world you are.</p>
+<p style="margin-top:12px"><b style="color:#fff">Emergency helpline:</b> <a href="tel:+8801700000000" style="display:inline">+880 1700-000000</a> (24/7)</p>
+</div>
+<div><h4>Cover</h4>
+<a href="plans.html">All plans</a>
+<a href="plan.html?id=complete">Complete Single Trip</a>
+<a href="plan.html?id=schengen">Schengen Visa Cover</a>
+<a href="plan.html?id=family">Family Explorer</a>
+<a href="plan.html?id=domestic">Domestic Bangladesh Trip</a>
+<a href="quote.html">Get a quote</a></div>
+<div><h4>Help</h4>
+<a href="claims.html">File or track a claim</a>
+<a href="destinations.html">Destination cover checker</a>
+<a href="faq.html">Frequently asked questions</a>
+<a href="contact.html">Contact us</a>
+<a href="dashboard.html">My dashboard</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About TripShield</a>
+<a href="login.html">Log in</a>
+<a href="signup.html">Create account</a>
+<a href="forgot.html">Reset password</a></div>
+</div>
+<div class="base"><span>© 2026 TripShield Insurance Ltd. Travel with confidence.</span>
+<span>Dhaka · Chattogram · Sylhet · Khulna</span></div>
+</div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

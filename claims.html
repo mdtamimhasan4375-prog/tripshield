@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>File or track a claim — TripShield Insurance</title>
+<meta name="description" content="File a TripShield claim from your phone in five minutes and track it through documents review, assessment and decision.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="claims">
+<header class="site">
+<div class="nav">
+<a class="logo" href="index.html"><span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="currentColor"/><path d="M8.5 12l2.4 2.4L15.7 9.6" stroke="#0a2e3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Trip<em>Shield</em></span></a>
+<button class="icon-btn burger" id="burgerBtn" type="button" aria-label="Open menu">☰</button>
+<nav class="links" id="navLinks">
+<a href="plans.html" data-nav="plans">Plans</a>
+<a href="quote.html" data-nav="quote">Get a quote</a>
+<a href="claims.html" data-nav="claims">Claims</a>
+<a href="destinations.html" data-nav="destinations">Destinations</a>
+<a href="about.html" data-nav="about">About</a>
+<a href="faq.html" data-nav="faq">FAQ</a>
+<a href="contact.html" data-nav="contact">Contact</a>
+<button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">☾</button>
+<span id="authArea" style="display:flex;gap:12px;align-items:center"></span>
+</nav>
+</div>
+</header>
+
+<section>
+<div class="wrap">
+<h1>Claims, made human</h1>
+<p class="muted" style="max-width:46rem;margin:12px 0 30px">Something went wrong on your trip — the last thing you need is paperwork battles. File below in about five minutes, keep your claim reference, and track every stage. Most claims are decided within five working days of complete documents.</p>
+<div class="split">
+<div class="panel">
+<h2 style="font-size:1.35rem">File a claim</h2>
+<form id="claimForm" style="display:grid;gap:15px;margin-top:18px">
+<div class="field"><label for="clPolicyPick">Your policy</label><select id="clPolicyPick"></select></div>
+<div class="field"><label for="clPolicy">Policy reference</label><input id="clPolicy" style="text-transform:uppercase"><span class="err">Enter your policy reference, for example TS-AB12CD.</span></div>
+<div class="form-grid">
+<div class="field"><label for="clType">What happened?</label>
+<select id="clType">
+<option>Medical emergency</option><option>Trip cancellation</option><option>Lost or damaged baggage</option>
+<option>Flight delay</option><option>Gadget theft or damage</option><option>Missed connection</option><option>Personal liability</option>
+</select></div>
+<div class="field"><label for="clDate">Incident date</label><input type="date" id="clDate"><span class="err">Enter the date it happened (not in the future).</span></div>
+<div class="field"><label for="clAmount">Amount claimed (BDT)</label><input type="number" id="clAmount" min="1"><span class="err">Enter the amount you are claiming.</span></div>
+</div>
+<div class="form-grid">
+<div class="field"><label for="clName">Your full name</label><input id="clName"><span class="err">Enter your full name.</span></div>
+<div class="field"><label for="clEmail">Email for updates</label><input type="email" id="clEmail"><span class="err">Enter a valid email address.</span></div>
+</div>
+<div class="field"><label for="clDesc">Tell us what happened</label><textarea id="clDesc" rows="4"></textarea><span class="err">Please describe what happened in at least 20 characters.</span></div>
+<div>
+<h3 style="margin-bottom:10px">Documents you have ready</h3>
+<div style="display:grid;gap:9px">
+<label class="check-row"><input type="checkbox" data-doc="Medical reports and bills"><span class="grow small"><b>Medical reports and itemised bills</b> — for medical claims</span></label>
+<label class="check-row"><input type="checkbox" data-doc="Airline or hotel letters"><span class="grow small"><b>Airline / hotel letters</b> — delay, cancellation or missed connection</span></label>
+<label class="check-row"><input type="checkbox" data-doc="Police or property report"><span class="grow small"><b>Police or property irregularity report</b> — theft or lost baggage</span></label>
+<label class="check-row"><input type="checkbox" data-doc="Receipts and proof of payment"><span class="grow small"><b>Receipts and proof of payment</b> — everything you paid for</span></label>
+<label class="check-row"><input type="checkbox" data-doc="Passport and boarding passes"><span class="grow small"><b>Passport copies and boarding passes</b></span></label>
+</div>
+<p class="muted small" style="margin-top:10px">Missing something? File anyway — we will email you a short list of exactly what we still need.</p>
+</div>
+<button class="btn" type="submit" style="width:100%">Submit claim</button>
+</form>
+<div id="claimResult" style="margin-top:22px"></div>
+</div>
+<div>
+<div class="panel">
+<h2 style="font-size:1.35rem">Track your claim</h2>
+<form id="trackForm" style="display:grid;gap:13px;margin-top:16px">
+<div class="field"><label for="trackRef">Claim reference</label><input id="trackRef" style="text-transform:uppercase"></div>
+<button class="btn teal" type="submit" style="width:100%">Track claim</button>
+</form>
+<div id="trackResult" style="margin-top:18px"></div>
+</div>
+<div class="panel" style="margin-top:20px">
+<img src="images/1008155.jpg" alt="Traveller with a suitcase at the airport" style="border-radius:14px;height:180px;width:100%;object-fit:cover;margin-bottom:16px">
+<h3>In an emergency right now?</h3>
+<p class="muted small" style="margin:8px 0 14px">Call our 24/7 assistance line from anywhere in the world. We can guarantee hospital payment, arrange evacuation and speak to your family in Bangla.</p>
+<a class="btn" href="tel:+8801700000000" style="width:100%">Call +880 1700-000000</a>
+</div>
+<div class="panel" style="margin-top:20px">
+<h3>How decisions are made</h3>
+<ol class="timeline" style="margin-top:16px">
+<li class="done"><b>Submitted</b><span class="muted small">You receive your claim reference instantly.</span></li>
+<li class="done"><b>Documents review</b><span class="muted small">We confirm what we have and ask once for anything missing.</span></li>
+<li class="done"><b>Assessment</b><span class="muted small">An assessor checks your case against your policy cover.</span></li>
+<li class="done"><b>Decision</b><span class="muted small">Outcome by email, payment to your bank or bKash.</span></li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="site">
+<div class="wrap">
+<div class="cols">
+<div>
+<a class="logo" href="index.html" style="color:#fff"><span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="currentColor"/><path d="M8.5 12l2.4 2.4L15.7 9.6" stroke="#0a2e3f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Trip<em>Shield</em></span></a>
+<p style="margin-top:14px;max-width:22rem">Travel insurance written in plain language, priced honestly upfront, and backed by a 24/7 helpline in Bangla and English — wherever in the world you are.</p>
+<p style="margin-top:12px"><b style="color:#fff">Emergency helpline:</b> <a href="tel:+8801700000000" style="display:inline">+880 1700-000000</a> (24/7)</p>
+</div>
+<div><h4>Cover</h4>
+<a href="plans.html">All plans</a>
+<a href="plan.html?id=complete">Complete Single Trip</a>
+<a href="plan.html?id=schengen">Schengen Visa Cover</a>
+<a href="plan.html?id=family">Family Explorer</a>
+<a href="plan.html?id=domestic">Domestic Bangladesh Trip</a>
+<a href="quote.html">Get a quote</a></div>
+<div><h4>Help</h4>
+<a href="claims.html">File or track a claim</a>
+<a href="destinations.html">Destination cover checker</a>
+<a href="faq.html">Frequently asked questions</a>
+<a href="contact.html">Contact us</a>
+<a href="dashboard.html">My dashboard</a></div>
+<div><h4>Company</h4>
+<a href="about.html">About TripShield</a>
+<a href="login.html">Log in</a>
+<a href="signup.html">Create account</a>
+<a href="forgot.html">Reset password</a></div>
+</div>
+<div class="base"><span>© 2026 TripShield Insurance Ltd. Travel with confidence.</span>
+<span>Dhaka · Chattogram · Sylhet · Khulna</span></div>
+</div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
